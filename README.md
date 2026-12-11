@@ -1,4 +1,4 @@
-hey there 🤚👋
+
 # 👋 Hey there! I'm a Developer, Student & Tech Enthusiast!
 
 I'm an enthusiastic **AI & Data Science student at KSSEM Engineering College**, passionate about transforming creative ideas into meaningful digital experiences. 💻
